@@ -1,0 +1,1145 @@
+{
+  "stats": {
+    "suites": 14,
+    "tests": 14,
+    "passes": 14,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-07-31T06:51:51.056Z",
+    "end": "2026-07-31T06:52:35.791Z",
+    "duration": 44735,
+    "testsRegistered": 14,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "161025a1-6b22-49bf-89d4-5981740e5619",
+      "title": "",
+      "fullFile": "",
+      "file": "",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f35abdcc-b5b1-4b8f-a285-62a2958852f4",
+          "title": "Login",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\1_login.test.js",
+          "file": "\\test\\1_login.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Login\"",
+              "fullTitle": "Login \"before all\" hook in \"Login\"",
+              "timedOut": false,
+              "duration": 3321,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\n        loginPage = new LoginPage(driver);\n        homePage = new HomePage(driver);",
+              "err": {},
+              "uuid": "f3c53f47-a67c-42cf-abd0-c8803976ec38",
+              "parentUUID": "f35abdcc-b5b1-4b8f-a285-62a2958852f4",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Login\"",
+              "fullTitle": "Login \"after all\" hook in \"Login\"",
+              "timedOut": false,
+              "duration": 85,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "de03238e-7d72-40b3-a31f-b03b41c8ea05",
+              "parentUUID": "f35abdcc-b5b1-4b8f-a285-62a2958852f4",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe iniciar sesión correctamente",
+              "fullTitle": "Login Debe iniciar sesión correctamente",
+              "timedOut": false,
+              "duration": 2263,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n            await loginPage.open();\n            await loginPage.login('rossaespinal01@gmail.com', '123456');\n            expect(await homePage.isLogged()).to.equal(true);\n            await takeScreenshot(driver, 'login_exitoso');\n        } catch (error) {\n            \n            await takeScreenshot(driver, 'login_error');\n            throw error;\n        }",
+              "err": {},
+              "uuid": "aff54219-7e0c-414c-88a3-11aac947eeea",
+              "parentUUID": "f35abdcc-b5b1-4b8f-a285-62a2958852f4",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "aff54219-7e0c-414c-88a3-11aac947eeea"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2263,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "58a3702d-0965-4931-afe9-a2739442c8fc",
+          "title": "Login - Prueba Negativa",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\1b_login_negativo.test.js",
+          "file": "\\test\\1b_login_negativo.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Login - Prueba Negativa\"",
+              "fullTitle": "Login - Prueba Negativa \"before all\" hook in \"Login - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 1302,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);",
+              "err": {},
+              "uuid": "c2225537-8f37-4a9c-9aa3-b567bbe926ec",
+              "parentUUID": "58a3702d-0965-4931-afe9-a2739442c8fc",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Login - Prueba Negativa\"",
+              "fullTitle": "Login - Prueba Negativa \"after all\" hook in \"Login - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 82,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "12fbb655-7a77-49c0-90c4-bbbe079a006e",
+              "parentUUID": "58a3702d-0965-4931-afe9-a2739442c8fc",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe rechazar el login con contraseña incorrecta",
+              "fullTitle": "Login - Prueba Negativa Debe rechazar el login con contraseña incorrecta",
+              "timedOut": false,
+              "duration": 1507,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', 'contraseñaIncorrecta');\n    const errorMsg = await loginPage.getErrorMessage();\n    expect(errorMsg).to.include('incorrectos');\n    await takeScreenshot(driver, 'login_negativo');\n} catch (error) {\n    await takeScreenshot(driver, 'login_negativo_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "ec7fa5ae-f169-47db-b1a1-efbfed9e10d9",
+              "parentUUID": "58a3702d-0965-4931-afe9-a2739442c8fc",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "ec7fa5ae-f169-47db-b1a1-efbfed9e10d9"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1507,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "c009329d-f5f9-4dc8-b29f-ddebc4294383",
+          "title": "Login - Prueba de Límites",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\1c_login_limite.test.js",
+          "file": "\\test\\1c_login_limite.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Login - Prueba de Límites\"",
+              "fullTitle": "Login - Prueba de Límites \"before all\" hook in \"Login - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 1091,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);",
+              "err": {},
+              "uuid": "dc1a7271-970b-4f43-9c44-bd237eb4de4d",
+              "parentUUID": "c009329d-f5f9-4dc8-b29f-ddebc4294383",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Login - Prueba de Límites\"",
+              "fullTitle": "Login - Prueba de Límites \"after all\" hook in \"Login - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 94,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "6fb7c843-24a3-4aaf-b026-144c55258d1e",
+              "parentUUID": "c009329d-f5f9-4dc8-b29f-ddebc4294383",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir enviar el formulario con campos vacíos",
+              "fullTitle": "Login - Prueba de Límites No debe permitir enviar el formulario con campos vacíos",
+              "timedOut": false,
+              "duration": 1628,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n            await loginPage.open();\n            await loginPage.login('', '');\n            const isInvalid = await loginPage.isEmailFieldInvalid();\n            expect(isInvalid).to.equal(true);\n            const currentUrl = await driver.getCurrentUrl();\n            expect(currentUrl).to.equal('http://localhost:3000/');\n            await takeScreenshot(driver, 'login_limite');\n        } catch (error) {\n            \n            await takeScreenshot(driver, 'login_limite_error');\n            throw error;\n        }",
+              "err": {},
+              "uuid": "c289a9a0-a22b-41b0-9aac-693ae07d9650",
+              "parentUUID": "c009329d-f5f9-4dc8-b29f-ddebc4294383",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "c289a9a0-a22b-41b0-9aac-693ae07d9650"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1628,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "9fef42bf-075a-445f-994d-9a14fe19849f",
+          "title": "Agregar Usuario",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\2_addUser.test.js",
+          "file": "\\test\\2_addUser.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Agregar Usuario\"",
+              "fullTitle": "Agregar Usuario \"before all\" hook in \"Agregar Usuario\"",
+              "timedOut": false,
+              "duration": 1320,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\n        loginPage = new LoginPage(driver);\n        homePage = new HomePage(driver);\n        addUserPage = new AddUserPage(driver);",
+              "err": {},
+              "uuid": "4e035553-bae0-4293-b7af-7b9f83b9347f",
+              "parentUUID": "9fef42bf-075a-445f-994d-9a14fe19849f",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Agregar Usuario\"",
+              "fullTitle": "Agregar Usuario \"after all\" hook in \"Agregar Usuario\"",
+              "timedOut": false,
+              "duration": 93,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "b1d77370-96eb-42f6-9ab2-e63e383f1654",
+              "parentUUID": "9fef42bf-075a-445f-994d-9a14fe19849f",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe agregar un usuario correctamente",
+              "fullTitle": "Agregar Usuario Debe agregar un usuario correctamente",
+              "timedOut": false,
+              "duration": 1584,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n            await loginPage.open();\n            await loginPage.login(\n                'rossaespinal01@gmail.com',\n                '123456'\n            );\n            expect(await homePage.isLogged()).to.equal(true);\n           \n            await addUserPage.open();\n          \n            await addUserPage.createUser(\n                'Pedro Pérez',\n                'pedro@test.com',\n                '8091234567',\n                'user.jpg'\n            );\n    \n            const page = await driver.getPageSource();\n            expect(page).to.include('Pedro Pérez');\n            await takeScreenshot(driver, 'usuario_agregado');\n        }\n        catch (error) {\n            await takeScreenshot(driver, 'usuario_agregado_error');\n            throw error;\n        }",
+              "err": {},
+              "uuid": "10fca6fb-0fde-496d-af3c-6437eda6add3",
+              "parentUUID": "9fef42bf-075a-445f-994d-9a14fe19849f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "10fca6fb-0fde-496d-af3c-6437eda6add3"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1584,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "f7fcb5a5-f2b8-417d-ae07-5cc4d39a2420",
+          "title": "Agregar Usuario - Prueba Negativa",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\2b_addUser_negativo.test.js",
+          "file": "\\test\\2b_addUser_negativo.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Agregar Usuario - Prueba Negativa\"",
+              "fullTitle": "Agregar Usuario - Prueba Negativa \"before all\" hook in \"Agregar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 1180,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\n        loginPage = new LoginPage(driver);\n        addUserPage = new AddUserPage(driver);",
+              "err": {},
+              "uuid": "a7205b6f-52ca-434d-80b0-5e891e102bf9",
+              "parentUUID": "f7fcb5a5-f2b8-417d-ae07-5cc4d39a2420",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Agregar Usuario - Prueba Negativa\"",
+              "fullTitle": "Agregar Usuario - Prueba Negativa \"after all\" hook in \"Agregar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 72,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "4dd6a802-0072-4a05-b503-316458dba93f",
+              "parentUUID": "f7fcb5a5-f2b8-417d-ae07-5cc4d39a2420",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir agregar un usuario con email inválido",
+              "fullTitle": "Agregar Usuario - Prueba Negativa No debe permitir agregar un usuario con email inválido",
+              "timedOut": false,
+              "duration": 1734,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await addUserPage.open();\n    await addUserPage.createUser('Usuario Prueba', 'correo-invalido', '8091234567', 'user.jpg');\n    const isInvalid = await addUserPage.isFieldInvalid('userEmail');\n    expect(isInvalid).to.equal(true);\n    const currentUrl = await driver.getCurrentUrl();\n    expect(currentUrl).to.include('/add');\n    await takeScreenshot(driver, 'addUser_negativo');\n} catch (error) {\n    \n    await takeScreenshot(driver, 'addUser_negativo_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "de56027d-a382-4a23-8fd0-7ca50343ef41",
+              "parentUUID": "f7fcb5a5-f2b8-417d-ae07-5cc4d39a2420",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "de56027d-a382-4a23-8fd0-7ca50343ef41"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1734,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "40bb953e-9aec-40b8-b380-3a382747edc1",
+          "title": "Agregar Usuario - Prueba de Límites",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\2c_addUser_limite.test.js",
+          "file": "\\test\\2c_addUser_limite.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Agregar Usuario - Prueba de Límites\"",
+              "fullTitle": "Agregar Usuario - Prueba de Límites \"before all\" hook in \"Agregar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 1321,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\naddUserPage = new AddUserPage(driver);",
+              "err": {},
+              "uuid": "d971a842-2240-4feb-b67b-150011ed726f",
+              "parentUUID": "40bb953e-9aec-40b8-b380-3a382747edc1",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Agregar Usuario - Prueba de Límites\"",
+              "fullTitle": "Agregar Usuario - Prueba de Límites \"after all\" hook in \"Agregar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 81,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "e219c169-dd63-4669-8b80-c9b3db7ad8c8",
+              "parentUUID": "40bb953e-9aec-40b8-b380-3a382747edc1",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir agregar un usuario sin nombre",
+              "fullTitle": "Agregar Usuario - Prueba de Límites No debe permitir agregar un usuario sin nombre",
+              "timedOut": false,
+              "duration": 1567,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await addUserPage.open();\n    await addUserPage.createUser('', 'limite@test.com', '8091234567', 'user.jpg');\n    const isInvalid = await addUserPage.isFieldInvalid('userName');\n    expect(isInvalid).to.equal(true);\n    await takeScreenshot(driver, 'addUser_limite');\n} catch (error) {\n    \n    await takeScreenshot(driver, 'addUser_limite_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "34dc82e9-394c-4fbe-ac24-73cdb46a593e",
+              "parentUUID": "40bb953e-9aec-40b8-b380-3a382747edc1",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "34dc82e9-394c-4fbe-ac24-73cdb46a593e"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1567,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "799e4236-7629-4c28-b9da-18fdcd89afc8",
+          "title": "Actualizar Usuario",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\3_updateUser.test.js",
+          "file": "\\test\\3_updateUser.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Actualizar Usuario\"",
+              "fullTitle": "Actualizar Usuario \"before all\" hook in \"Actualizar Usuario\"",
+              "timedOut": false,
+              "duration": 1325,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\n        loginPage = new LoginPage(driver);\n        homePage = new HomePage(driver);\n        updateUserPage = new UpdateUserPage(driver);",
+              "err": {},
+              "uuid": "6c4426b3-e6ab-4354-ae94-c9cb68d98ced",
+              "parentUUID": "799e4236-7629-4c28-b9da-18fdcd89afc8",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Actualizar Usuario\"",
+              "fullTitle": "Actualizar Usuario \"after all\" hook in \"Actualizar Usuario\"",
+              "timedOut": false,
+              "duration": 75,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "6e804f6e-ff1f-45d0-a7ac-15b60ba00ca1",
+              "parentUUID": "799e4236-7629-4c28-b9da-18fdcd89afc8",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe actualizar un usuario correctamente",
+              "fullTitle": "Actualizar Usuario Debe actualizar un usuario correctamente",
+              "timedOut": false,
+              "duration": 1715,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    \n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    expect(await homePage.isLogged()).to.equal(true);\n    await homePage.open();\n    await homePage.clickEditByName('Pedro Pérez');\n    await updateUserPage.updateUser(\n        'Pedro Pérez Actualizado',\n        'pedro.actualizado@test.com',\n        '8099999999'\n    );\n    await homePage.waitForUser('Pedro Pérez Actualizado');\n    expect(await homePage.isUserPresent('Pedro Pérez Actualizado')).to.equal(true);\n    await takeScreenshot(driver, 'usuario_actualizado');\n} catch (error) {\n    await takeScreenshot(driver, 'usuario_actualizado_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "11df41ad-aef1-44a1-982f-cd7515eeacbd",
+              "parentUUID": "799e4236-7629-4c28-b9da-18fdcd89afc8",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "11df41ad-aef1-44a1-982f-cd7515eeacbd"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1715,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "cecf08a4-5f9b-473a-bec9-9b48ab90a8a1",
+          "title": "Actualizar Usuario - Prueba Negativa",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\3b_updateUser_negativo.test.js",
+          "file": "\\test\\3b_updateUser_negativo.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Actualizar Usuario - Prueba Negativa\"",
+              "fullTitle": "Actualizar Usuario - Prueba Negativa \"before all\" hook in \"Actualizar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 1379,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\nhomePage = new HomePage(driver);\nupdateUserPage = new UpdateUserPage(driver);",
+              "err": {},
+              "uuid": "db0141cd-c32c-45cc-bc19-e13622a95ad7",
+              "parentUUID": "cecf08a4-5f9b-473a-bec9-9b48ab90a8a1",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Actualizar Usuario - Prueba Negativa\"",
+              "fullTitle": "Actualizar Usuario - Prueba Negativa \"after all\" hook in \"Actualizar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 75,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "6ec7c76f-3a41-4222-ac53-a18a86b06082",
+              "parentUUID": "cecf08a4-5f9b-473a-bec9-9b48ab90a8a1",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir actualizar con un email inválido",
+              "fullTitle": "Actualizar Usuario - Prueba Negativa No debe permitir actualizar con un email inválido",
+              "timedOut": false,
+              "duration": 1784,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await homePage.open();\n    await homePage.clickEditByName('Pedro Pérez Actualizado');\n    await updateUserPage.updateUser(\n        'Pedro Pérez Actualizado',\n        'correo-invalido',\n        '8099999999'\n    );\n    const isInvalid = await updateUserPage.isFieldInvalid('email');\n    expect(isInvalid).to.equal(true);\n    await takeScreenshot(driver, 'updateUser_negativo');\n} catch (error) {\n    \n    await takeScreenshot(driver, 'updateUser_negativo_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "11d80903-46bf-4651-91c0-13e3e36c8945",
+              "parentUUID": "cecf08a4-5f9b-473a-bec9-9b48ab90a8a1",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "11d80903-46bf-4651-91c0-13e3e36c8945"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1784,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "a373b346-7bcd-4177-a6a0-4e41e45f47dc",
+          "title": "Actualizar Usuario - Prueba de Límites",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\3c_updateUser_limite.test.js",
+          "file": "\\test\\3c_updateUser_limite.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Actualizar Usuario - Prueba de Límites\"",
+              "fullTitle": "Actualizar Usuario - Prueba de Límites \"before all\" hook in \"Actualizar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 1168,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\nhomePage = new HomePage(driver);\nupdateUserPage = new UpdateUserPage(driver);",
+              "err": {},
+              "uuid": "3dfd76fe-affa-44c6-a290-a6716ec11ad7",
+              "parentUUID": "a373b346-7bcd-4177-a6a0-4e41e45f47dc",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Actualizar Usuario - Prueba de Límites\"",
+              "fullTitle": "Actualizar Usuario - Prueba de Límites \"after all\" hook in \"Actualizar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 100,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "58843b86-6499-4731-baff-197018610b54",
+              "parentUUID": "a373b346-7bcd-4177-a6a0-4e41e45f47dc",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir actualizar con un teléfono de menos de 10 dígitos",
+              "fullTitle": "Actualizar Usuario - Prueba de Límites No debe permitir actualizar con un teléfono de menos de 10 dígitos",
+              "timedOut": false,
+              "duration": 1937,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await homePage.open();\n    await homePage.clickEditByName('Pedro Pérez Actualizado');\n    await updateUserPage.updateUser(\n        'Pedro Pérez Actualizado',\n        'pedro.actualizado@test.com',\n        '123'\n    );\n    const isInvalid = await updateUserPage.isFieldInvalid('phone');\n    expect(isInvalid).to.equal(true);\n    await takeScreenshot(driver, 'updateUser_limite');\n} catch (error) {\n    \n    await takeScreenshot(driver, 'updateUser_limite_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "44aebe5d-0947-470d-bfb0-e3bd56ffee1f",
+              "parentUUID": "a373b346-7bcd-4177-a6a0-4e41e45f47dc",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "44aebe5d-0947-470d-bfb0-e3bd56ffee1f"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1937,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "1ee2fd17-6a3c-4eaf-8ccc-b56ca6a0cf5a",
+          "title": "Eliminar Usuario - Prueba de Límites",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\4_deleteUser_limite.test.js",
+          "file": "\\test\\4_deleteUser_limite.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Eliminar Usuario - Prueba de Límites\"",
+              "fullTitle": "Eliminar Usuario - Prueba de Límites \"before all\" hook in \"Eliminar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 1325,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\nhomePage = new HomePage(driver);",
+              "err": {},
+              "uuid": "cc6e4c1c-c5aa-4d14-a09a-05abc3fed467",
+              "parentUUID": "1ee2fd17-6a3c-4eaf-8ccc-b56ca6a0cf5a",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Eliminar Usuario - Prueba de Límites\"",
+              "fullTitle": "Eliminar Usuario - Prueba de Límites \"after all\" hook in \"Eliminar Usuario - Prueba de Límites\"",
+              "timedOut": false,
+              "duration": 81,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "7743e480-5db8-44b0-8336-d2dd9429ab78",
+              "parentUUID": "1ee2fd17-6a3c-4eaf-8ccc-b56ca6a0cf5a",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe conservar al usuario si se cancela la confirmación de borrado",
+              "fullTitle": "Eliminar Usuario - Prueba de Límites Debe conservar al usuario si se cancela la confirmación de borrado",
+              "timedOut": false,
+              "duration": 1516,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await homePage.open();\n    await homePage.clickDeleteByNameAndCancel('Pedro Pérez Actualizado');\n    const stillPresent = await homePage.isUserPresent('Pedro Pérez Actualizado');\n    \n    expect(stillPresent).to.equal(true);\n    await takeScreenshot(driver, 'deleteUser_limite');\n} catch (error) {\n    await takeScreenshot(driver, 'deleteUser_limite_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "5a24be3b-8998-4128-a1ac-8516ec68739d",
+              "parentUUID": "1ee2fd17-6a3c-4eaf-8ccc-b56ca6a0cf5a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "5a24be3b-8998-4128-a1ac-8516ec68739d"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1516,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "6c61fb9a-92c9-44b5-81f8-97319ec30d1e",
+          "title": "Eliminar Usuario - Prueba Negativa",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\4a_deleteUser_negativo.test.js",
+          "file": "\\test\\4a_deleteUser_negativo.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Eliminar Usuario - Prueba Negativa\"",
+              "fullTitle": "Eliminar Usuario - Prueba Negativa \"before all\" hook in \"Eliminar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 1188,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);",
+              "err": {},
+              "uuid": "83f2165c-60b8-41b7-b6db-b24c8a4ea103",
+              "parentUUID": "6c61fb9a-92c9-44b5-81f8-97319ec30d1e",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Eliminar Usuario - Prueba Negativa\"",
+              "fullTitle": "Eliminar Usuario - Prueba Negativa \"after all\" hook in \"Eliminar Usuario - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 86,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "7a6c8c93-48aa-4da6-9978-ee8a65d57a74",
+              "parentUUID": "6c61fb9a-92c9-44b5-81f8-97319ec30d1e",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe fallar al intentar eliminar un usuario inexistente",
+              "fullTitle": "Eliminar Usuario - Prueba Negativa No debe fallar al intentar eliminar un usuario inexistente",
+              "timedOut": false,
+              "duration": 1336,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n            await loginPage.open();\n            await loginPage.login('rossaespinal01@gmail.com', '123456');\n            \n            await driver.get('http://localhost:3000/delete/000000000000000000000000');\n            const currentUrl = await driver.getCurrentUrl();\n            expect(currentUrl).to.equal('http://localhost:3000/');\n            await takeScreenshot(driver, 'deleteUser_negativo');\n        } catch (error) {\n            \n            await takeScreenshot(driver, 'deleteUser_negativo_error');\n            throw error;\n        }",
+              "err": {},
+              "uuid": "d65cfb66-7a4d-4885-9cd2-c70534408358",
+              "parentUUID": "6c61fb9a-92c9-44b5-81f8-97319ec30d1e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "d65cfb66-7a4d-4885-9cd2-c70534408358"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1336,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "5da5bc81-fdef-4a22-83d1-8e84137a8b2f",
+          "title": "Eliminar Usuario",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\4b_deleteUser.test.js",
+          "file": "\\test\\4b_deleteUser.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Eliminar Usuario\"",
+              "fullTitle": "Eliminar Usuario \"before all\" hook in \"Eliminar Usuario\"",
+              "timedOut": false,
+              "duration": 1170,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\nhomePage = new HomePage(driver);",
+              "err": {},
+              "uuid": "31b87c4d-637d-4046-b0e3-dd01350bc374",
+              "parentUUID": "5da5bc81-fdef-4a22-83d1-8e84137a8b2f",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Eliminar Usuario\"",
+              "fullTitle": "Eliminar Usuario \"after all\" hook in \"Eliminar Usuario\"",
+              "timedOut": false,
+              "duration": 83,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "2c274ede-97e1-42e2-b2a5-442a5b09104a",
+              "parentUUID": "5da5bc81-fdef-4a22-83d1-8e84137a8b2f",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe eliminar un usuario correctamente",
+              "fullTitle": "Eliminar Usuario Debe eliminar un usuario correctamente",
+              "timedOut": false,
+              "duration": 1714,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    \n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    expect(await homePage.isLogged()).to.equal(true);\n    await homePage.open();\n    \n    await homePage.clickDeleteByName('Pedro Pérez Actualizado');\n    const page = await driver.getPageSource();\n    expect(page).to.not.include('Pedro Pérez Actualizado');\n    await takeScreenshot(driver, 'usuario_eliminado');\n} catch (error) {\n    await takeScreenshot(driver, 'usuario_eliminado_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "506d623b-6d6e-4331-bf12-9c4e2ff47130",
+              "parentUUID": "5da5bc81-fdef-4a22-83d1-8e84137a8b2f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "506d623b-6d6e-4331-bf12-9c4e2ff47130"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1714,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "100f6835-c802-428e-b7c6-95a1deb20f84",
+          "title": "Logout",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\5_logout.test.js",
+          "file": "\\test\\5_logout.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Logout\"",
+              "fullTitle": "Logout \"before all\" hook in \"Logout\"",
+              "timedOut": false,
+              "duration": 1384,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\nloginPage = new LoginPage(driver);\nhomePage = new HomePage(driver);",
+              "err": {},
+              "uuid": "56b9d29e-ad7d-4725-b2c8-81f09965f3ec",
+              "parentUUID": "100f6835-c802-428e-b7c6-95a1deb20f84",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Logout\"",
+              "fullTitle": "Logout \"after all\" hook in \"Logout\"",
+              "timedOut": false,
+              "duration": 64,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "1f60b550-3d2a-4bb8-9555-a7f5b718d38f",
+              "parentUUID": "100f6835-c802-428e-b7c6-95a1deb20f84",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe cerrar sesión correctamente",
+              "fullTitle": "Logout Debe cerrar sesión correctamente",
+              "timedOut": false,
+              "duration": 1712,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    expect(await homePage.isLogged()).to.equal(true);\n    await homePage.clickLogout();\n    const registerTabLocated = await driver.wait(\n        until.elementLocated(By.xpath(\"//button[contains(text(),'Registrarse')]\")),\n        10000\n    );\n    const registerTab = await driver.wait(\n        until.elementIsVisible(registerTabLocated),\n        10000\n    );\n    expect(await registerTab.isDisplayed()).to.equal(true);\n    await takeScreenshot(driver, 'logout_exitoso');\n} catch (error) {\n    await takeScreenshot(driver, 'logout_error');\n    \n    throw error;\n}",
+              "err": {},
+              "uuid": "38df2c21-43b2-4938-99b0-c108aea384d9",
+              "parentUUID": "100f6835-c802-428e-b7c6-95a1deb20f84",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "38df2c21-43b2-4938-99b0-c108aea384d9"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1712,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "f2fb7cc9-9edd-42f8-acd0-9086daea2931",
+          "title": "Logout - Prueba Negativa",
+          "fullFile": "C:\\Users\\Admin\\source\\Programacion web\\manage-user\\selenium-tests\\test\\5b_logout_negativo.test.js",
+          "file": "\\test\\5b_logout_negativo.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"Logout - Prueba Negativa\"",
+              "fullTitle": "Logout - Prueba Negativa \"before all\" hook in \"Logout - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 1410,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await createDriver();\n        loginPage = new LoginPage(driver);\n        homePage = new HomePage(driver);",
+              "err": {},
+              "uuid": "ab0e20ab-db4c-4ced-8722-03f6cd2d8be8",
+              "parentUUID": "f2fb7cc9-9edd-42f8-acd0-9086daea2931",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"Logout - Prueba Negativa\"",
+              "fullTitle": "Logout - Prueba Negativa \"after all\" hook in \"Logout - Prueba Negativa\"",
+              "timedOut": false,
+              "duration": 81,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "d9895eba-9ac8-470e-a588-c0dd7c651617",
+              "parentUUID": "f2fb7cc9-9edd-42f8-acd0-9086daea2931",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "No debe permitir acceder a /add después de cerrar sesión",
+              "fullTitle": "Logout - Prueba Negativa No debe permitir acceder a /add después de cerrar sesión",
+              "timedOut": false,
+              "duration": 1689,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "try {\n    await loginPage.open();\n    await loginPage.login('rossaespinal01@gmail.com', '123456');\n    await homePage.clickLogout();\n    await driver.get('http://localhost:3000/add');\n    const currentUrl = await driver.getCurrentUrl();\n    expect(currentUrl).to.equal('http://localhost:3000/');\n    await takeScreenshot(driver, 'logout_negativo');\n} catch (error) {\n    \n    await takeScreenshot(driver, 'logout_negativo_error');\n    throw error;\n}",
+              "err": {},
+              "uuid": "62da975d-2536-4405-99f6-26698015ffaf",
+              "parentUUID": "f2fb7cc9-9edd-42f8-acd0-9086daea2931",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "62da975d-2536-4405-99f6-26698015ffaf"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1689,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.6"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "ReporteSelenium",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.0.0"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "reports",
+        "reportFilename": "ReporteSelenium",
+        "overwrite": "false",
+        "html": "true",
+        "json": "true"
+      },
+      "version": "6.3.2"
+    }
+  }
+}

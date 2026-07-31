@@ -3,15 +3,8 @@ cat > .gitignore << 'EOF'
 node_modules/
 */node_modules/
 
-# Variables de entorno
-.env
 
-# Archivos subidos por usuarios
-upload/
 
-# Selenium - resultados generados
-selenium-tests/reports/
-selenium-tests/screenshots/
 
 # Logs
 npm-debug.log*
