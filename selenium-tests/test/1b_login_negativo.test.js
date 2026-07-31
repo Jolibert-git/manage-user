@@ -1,18 +1,22 @@
 const { expect } = require('chai');
 const createDriver = require('../utils/driver');
+
 const takeScreenshot = require('../utils/screenshot');
 const LoginPage = require('../pages/LoginPage');
 
 describe('Login - Prueba Negativa', function () {
+
     this.timeout(30000);
     let driver, loginPage;
 
     before(async () => {
         driver = await createDriver();
+
         loginPage = new LoginPage(driver);
     });
 
     after(async () => {
+        
         await driver.quit();
     });
 

@@ -18,14 +18,17 @@ class UpdateUserPage {
 
         const nameInput = await this.driver.findElement(By.id('name'));
         await nameInput.clear();
+
         await nameInput.sendKeys(name);
 
         const emailInput = await this.driver.findElement(By.id('email'));
         await emailInput.clear();
+
         await emailInput.sendKeys(email);
 
         const phoneInput = await this.driver.findElement(By.id('phone'));
         await phoneInput.clear();
+        
         await phoneInput.sendKeys(phone);
 
         await this.driver
