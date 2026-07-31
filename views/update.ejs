@@ -1,0 +1,30 @@
+<%- include('layoat/header') %>
+
+   <h1>Update Usuario</h1>  
+
+   <form class="row g-3" action="/update/<%= user._id%>" method="post" enctype="multipart/form-data">
+        <div class="col-md-6">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" value="<%= user.name %>" name="name" id="name" required minlength="2">
+        </div>
+        <div class="col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" value="<%= user.email %>" name="email" id="email" required>
+        </div>
+        <div class="col-6">
+            <label for="image" class="form-label">Image</label>
+            <input type="file" class="form-control"  name="image" id="image">
+            <img src="/<%= user.image %>"  width="50" height="50">
+        </div>
+        <div class="col-6">
+            <label for="phone" class="form-label">Phone</label>
+            <input type="text" class="form-control" value="<%= user.phone %>" name="phone" id="phone" required minlength="10" maxlength="10" pattern="[0-9]{10}">
+        </div>
+        
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary" id="updateButton">Update</button>
+        </div>
+
+    </form>
+
+<%- include('layoat/footer') %>

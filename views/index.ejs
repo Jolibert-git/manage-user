@@ -1,0 +1,28 @@
+ <%- include('layoat/header') %>
+
+   <h1>Pagina de inicio</h1>
+
+   <table class="table table-striped">
+
+      <tr>
+         <th>Id</th> <th>Name</th> <th>Address</th> <th>Phone</th> <th>Funtion</th>
+      </tr>
+      <% users.forEach((user, index) => { %>
+      <tr>
+         <td><%= index + 1%></td> 
+         <td><%= user.name%></td> 
+         <td><%= user.email%></td>  
+         <td><%= user.phone%></td> 
+
+         <td> 
+            <a href="/update/<%= user._id %>"> <i class="fa-solid fa-pen-to-square"></i> </a>  
+            <a href="/delete/<%= user._id %>" onclick="return confirm('¿Seguro que deseas eliminar este usuario?')"> <i class="fa-solid fa-trash text-danger"></i></a> 
+         </td>
+
+      </tr>
+      <% })%>
+      
+   </table>
+
+ <%- include('layoat/footer') %>
+

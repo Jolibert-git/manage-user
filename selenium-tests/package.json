@@ -1,0 +1,21 @@
+{
+  "name": "selenium-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha \"test/**/*.js\" --retries 1 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=ReporteSelenium,overwrite=false,html=true,json=true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chromedriver": "^151.0.2",
+    "selenium-webdriver": "^4.46.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.6",
+    "mochawesome": "^8.0.0"
+  }
+}
